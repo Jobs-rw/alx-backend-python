@@ -4,6 +4,8 @@ import asyncio
 import random
 
 
+import utils.transport
+import utils.session
 async def wait_random(max_delay: int = 10) -> float:
     """
         Args:
